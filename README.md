@@ -106,4 +106,4 @@ Os testes cobrem a conversão de valores no formato brasileiro, a virada de ano,
 Python · pdfplumber · pandas · openpyxl · reportlab (geração dos dados fictícios) · pytest · GitHub Actions
 
 ---
-Autor: **Gabriel Antônio Ribeiro**, Analista Financeiro · [LinkedIn](https://www.linkedin.com/in/gabriel-ant%C3%B4nio-ribeiro-017808210)
+Autor: **Gabriel Antônio Ribeiro**, Analista Financeiro · [LinkedIn](https://www.linkedin.com/in/gabriel-antonio-ribeiro)
